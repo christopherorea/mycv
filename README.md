@@ -109,7 +109,7 @@ I specialize in architecting **semantic infrastructure** that eliminates halluci
 - ✅ Understanding that AI maturity is organizational, not technical
 
 ---
-#### Case Study 5: Deterministic Ontology Engine & Medallion Pipeline
+#### [Case Study 5: Deterministic Ontology Engine & Medallion Pipeline](Case_Study_5_Deterministic%20Ontology%20Engine%20%26%20Medallion%20Pipeline.md)
 
 **The Challenge:** Eliminate unsustainable cloud token costs and runtime non-determinism in multi-agent LLM loops processing unstructured Fortune 100 documentation.
 
@@ -120,6 +120,28 @@ I specialize in architecting **semantic infrastructure** that eliminates halluci
 - ✅ **Zero telemetry data leakage** using *El Lector*, an air-gapped local developer auditing tool.
 
 **Key Innovation:** Implemented the **80/20 Architecture Rule**, hardcoding core logic into local graph ontologies and restricting generative LLMs strictly to the initial ontology build phase and complex edge-case fallbacks (<20%).
+
+---
+
+#### [Case Study 6: Statistical Governance & Production Data Auditing](Case_Study_6_Retrospective_Data_Auditing.md)
+
+**The Challenge:** Prevent silent data leakage, target contamination, temporal leakage, and statistical bias before analytical models reach production.
+
+**The Result:**
+- 📊 **6.2x signal recovery** in Enterprise Contact Center Sentiment ($R^2$: `4.83%` → **`29.80%`**) via entity-level aggregation (`agent_id`) and English proficiency integration.
+- 🚀 **+12.5 pts generalization lift** on continuous regression benchmarks (`0.713` → **`0.838`** 5-fold CV `HistGradientBoosting`).
+- 🧪 **Macroeconomic & Anti-Bias Rigor:** Replaced accounting identities and random splits in 30 years of INEGI series (`1993–2023`) with chronological validation and paired refutation tests.
+- 🧱 **Open-Source Governance Framework:** Standardized 5-phase methodology and reproducible `uv` pipelines in [multivariate-data-auditing](https://github.com/christopherorea/multivariate-data-auditing).
+
+---
+
+## 🌐 Live Apps & Open-Source Highlights
+
+- **Interactive CV & Case Studies:** [christopherorea.github.io/mycv](https://christopherorea.github.io/mycv/)
+- **Multivariate Data Auditing & Methodology:** [github.com/christopherorea/multivariate-data-auditing](https://github.com/christopherorea/multivariate-data-auditing)
+- **GameDeck Hub (NFC Phygital Backlog Manager):** [christopherorea.github.io/gamedeck-app](https://christopherorea.github.io/gamedeck-app/)
+- **Latam-IA Universal MCP Client:** [christopherorea.github.io/Latam-IA-MCP-client](https://christopherorea.github.io/Latam-IA-MCP-client/)
+- **Suanpan 2/5 Analog Linear Algebra Simulator:** [christopherorea.github.io/Algebra-lineal-abaco](https://christopherorea.github.io/Algebra-lineal-abaco/)
 
 ---
 
@@ -182,7 +204,8 @@ Rather than contributing to existing systems, I **own** the complete stack:
 2. Read **Case Study 2** for platform engineering, autonomous frameworks, and scalability.
 3. Read **Case Study 4** for real-time AI risk auditing, neuro-symbolic governance, and cost-optimized mitigation.
 4. Read **Case Study 5** for Medallion pipelines, local graph engines, and deterministic infrastructure.
-5. Compare them all to understand how architecture compounds across complex domains.
+5. Read **Case Study 6** for retrospective statistical auditing, anti-bias testing, and reproducible `uv` pipelines.
+6. Compare them all to understand how architecture compounds across complex domains.
 
 ### **For Organizational Architecture & Leadership Focus**
 
@@ -196,7 +219,7 @@ Rather than contributing to existing systems, I **own** the complete stack:
 
 ### **For the Complete Picture**
 
-* **Technical excellence (Cases 1, 2, 4, 5):** How to build deterministic, auditable AI systems, enforcing strict data pipelines and privacy boundaries.
+* **Technical excellence (Cases 1, 2, 4, 5, 6):** How to build deterministic, auditable AI systems, enforcing strict data pipelines, statistical rigor, and privacy boundaries.
 * **Organizational leadership (Case 3):** How to structure, enable, include, operate at scale, and maintain resilience under pressure.
 
 **Shows:** Ability to deliver impact through both **technical architecture** and **human/organizational systems**.
@@ -215,4 +238,4 @@ The future belongs to architects and leaders who can deliver impact through **bo
 ---
 
 
-*Portfolio compiled June 2026. Case Studies 1–4 are based on completed production deployments. Case Study 5 represents an active architectural spike and proof of concept.*
+*Portfolio updated December 2026. Case Studies 1–4 & 6 are based on completed deployments and reproducible audits. Case Study 5 represents an active architectural spike and proof of concept.*

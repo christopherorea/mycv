@@ -1,15 +1,14 @@
-
 {
   "portfolio_metadata": {
     "owner": "Christopher Orea",
     "version": "4.3.0",
-    "last_updated": "2024-07",
+    "last_updated": "2026-12-02",
     "language": "en"
   },
   "profile": {
     "name": "Christopher Orea",
     "title": "AI/ML Executive & Strategic Consultant",
-    "tagline": "From Engineer to Strategist: Proven Leadership & Profitability in AI for the S&P500. Translating Theory to Measurable Business Value and Leading Teams with Direct Impact on Profitability.",
+    "tagline": "From Engineer to Strategist: leading AI teams and turning complex research into measurable business results for the S&P 500.",
     "location": "Merida, Yucatan, Mexico",
     "availability": "Consulting & Enterprise Engagements",
     "contact": {
@@ -26,78 +25,108 @@
     ]
   },
   "executive_summary": {
-    "philosophy": "As a Strategic AI Leader, I specialize in transforming technical uncertainty into auditable assets and scalable capabilities. I architect Agentic AI systems, Knowledge Graphs, and enterprise MLOps to turn fragmented initiatives into structured knowledge systems.",
+    "philosophy": "I build AI systems that organizations can trust, audit, and scale—combining Agentic AI, Knowledge Graphs, and MLOps to turn experimentation into reliable business capability.",
     "core_pillars": [
       {
         "concept": "Ontology Engineering & Explainable AI (xAI)",
-        "detail": "I design architectures where LLMs execute logical reasoning via Knowledge Graphs, turning ambiguous data into structured knowledge systems that enable agentic retrieval and eliminate uncertainty in critical enterprise decision-making."
+        "detail": "I connect LLMs with Knowledge Graphs so AI systems reason over verified business data instead of guessing during critical decisions."
       },
       {
         "concept": "Agentic Systems & Enterprise Scaling",
-        "detail": "Operating across solution architecture and hands-on implementation, I lead the delivery of GenAI-enabled workflows and their robust scaling into federated infrastructures, ensuring technical continuity and long-term maintainability."
+        "detail": "From architecture to code, I take GenAI workflows from prototype to scalable, maintainable enterprise production."
       },
       {
         "concept": "AI Capability Building & Enablement",
-        "detail": "Beyond delivery, I design capability frameworks to intentionally grow AI maturity. This includes team structure principles and academy-style learning systems that improve delivery resilience and reduce dependency on single-point experts."
+        "detail": "Beyond building software, I design team structures and internal academies so organizations adopt AI without depending on a few key experts."
       },
       {
         "concept": "Zero-Trust Governance & Technological Sovereignty",
-        "detail": "I establish rigorous governance frameworks, evaluation systems, and cybersecurity standards to shield data, optimize OPEX, and ensure AI investments yield a systemic reduction of technical debt."
+        "detail": "I set clear governance, testing, and security standards to protect sensitive data, cut operating costs, and reduce technical debt."
       }
     ]
   },
   "case_studies": [
     {
-  "id": "deterministic-ontology-engine",
-  "slug": "deterministic-ontology-engine",
-  "title": "Deterministic Ontology Engine & Medallion Pipeline",
-  "subtitle": "Enterprise architecture replacing high-cost agentic workflows with deterministic graph ontologies for Fortune 100 scale.",
-  "executive_summary": "Architected a high-level R&D spike to automate 80% of core business logic using graph ontologies over a Medallion pipeline, effectively eliminating repetitive token costs per transaction while enforcing strict TDD governance.",
-  "paradigm_shift": "Shifted from expensive, non-deterministic generative AI workflows to local, deterministic ontology engines for runtime execution.",
-  "kpis": [
-    { "label": "Per-Transaction Token Cost", "before": "High / Variable", "after": "$0", "impact": "100% Runtime Cost Reduction" },
-    { "label": "Core Logic Automation", "before": "Generative LLMs", "after": "Graph Contracts", "impact": "80% Deterministic Execution" },
-    { "label": "Pipeline Test Coverage", "before": "Unknown", "after": "1,138 Tests", "impact": "Zero-Defect Baseline" }
-  ],
-  "role_and_ownership": [
-    "Architected the Medallion data pipeline (Raw -> Bronze -> Silver -> Gold) for ontology extraction.",
-    "Designed the 80/20 rule, reserving generative models strictly for complex edge cases.",
-    "Engineered 'El Lector', an air-gapped, zero-telemetry local tool for asynchronous task auditing.",
-    "Enforced strict TDD methodologies, achieving 1,138 automated green tests before integration."
-  ],
-  "challenge": "Generative AI agent workflows were driving unsustainable token burn and non-deterministic execution in production. The client required a solution to scale complex data extraction without exposing sensitive information or relying on costly LLM calls for standard transactions.",
-  "solution_sections": [
-    {
-      "title": "Medallion Architecture & The 80/20 Rule",
-      "content": "Transformed unstructured enterprise data into deterministic schema contracts. By utilizing an ontology-driven approach, 80% of the workflow executes locally without AI, isolating generative models strictly for the remaining 20% of edge cases.",
-      "list": [
-        "Raw-to-Gold Medallion data flow",
-        "Deterministic graph-based execution",
-        "Cost-isolated generative fallback"
+      "id": "deterministic-ontology-engine",
+      "slug": "deterministic-ontology-engine",
+      "title": "Deterministic Ontology Engine & Medallion Pipeline",
+      "subtitle": "Enterprise architecture replacing high-cost agentic workflows with deterministic graph ontologies for Fortune 100 scale.",
+      "executive_summary": "Architected a high-level R&D spike to automate 80% of core business logic using graph ontologies over a Medallion pipeline, effectively eliminating repetitive token costs per transaction while enforcing strict TDD governance.",
+      "paradigm_shift": "Shifted from expensive, non-deterministic generative AI workflows to local, deterministic ontology engines for runtime execution.",
+      "kpis": [
+        {
+          "label": "Per-Transaction Token Cost",
+          "before": "High / Variable",
+          "after": "$0",
+          "impact": "100% Runtime Cost Reduction"
+        },
+        {
+          "label": "Core Logic Automation",
+          "before": "Generative LLMs",
+          "after": "Graph Contracts",
+          "impact": "80% Deterministic Execution"
+        },
+        {
+          "label": "Pipeline Test Coverage",
+          "before": "Unknown",
+          "after": "1,138 Tests",
+          "impact": "Zero-Defect Baseline"
+        }
+      ],
+      "role_and_ownership": [
+        "Architected the Medallion data pipeline (Raw -> Bronze -> Silver -> Gold) for ontology extraction.",
+        "Designed the 80/20 rule, reserving generative models strictly for complex edge cases.",
+        "Engineered 'El Lector', an air-gapped, zero-telemetry local tool for asynchronous task auditing.",
+        "Enforced strict TDD methodologies, achieving 1,138 automated green tests before integration."
+      ],
+      "challenge": "Generative AI agent workflows were driving unsustainable token burn and non-deterministic execution in production. The client required a solution to scale complex data extraction without exposing sensitive information or relying on costly LLM calls for standard transactions.",
+      "solution_sections": [
+        {
+          "title": "Medallion Architecture & The 80/20 Rule",
+          "content": "Transformed unstructured enterprise data into deterministic schema contracts. By utilizing an ontology-driven approach, 80% of the workflow executes locally without AI, isolating generative models strictly for the remaining 20% of edge cases.",
+          "list": [
+            "Raw-to-Gold Medallion data flow",
+            "Deterministic graph-based execution",
+            "Cost-isolated generative fallback"
+          ]
+        },
+        {
+          "title": "Strict TDD & Air-gapped Governance",
+          "content": "Implemented rigorous engineering standards across the AI pipeline. Engineered 'El Lector' to audit domain know-how locally, paired with exhaustive fault-injection and mutation testing across 347 enterprise cases.",
+          "list": [
+            "1,138 automated green tests",
+            "Zero-telemetry data privacy",
+            "Synthetic-to-real evaluation frameworks"
+          ]
+        }
+      ],
+      "metrics_comparison": [
+        {
+          "metric": "Runtime LLM Cost",
+          "before": "Per Transaction",
+          "after": "$0 (Local Compute)",
+          "change": "100% Reduction"
+        },
+        {
+          "metric": "Test Infrastructure",
+          "before": "Manual",
+          "after": "1,138 Automated Tests",
+          "change": "Enterprise-grade stability"
+        },
+        {
+          "metric": "Evaluation Sample",
+          "before": "Small Scale",
+          "after": "347 Verified Cases",
+          "change": "Massive Scale Validation"
+        }
+      ],
+      "takeaways": [
+        "Generative AI is best utilized to build ontologies, not to run daily deterministic transactions.",
+        "Shifting runtime decisions to local graph engines drastically outperforms LLMs in cost and reliability.",
+        "Strict TDD and air-gapped developer tools are mandatory for Fortune 100 data privacy.",
+        "True architectural leadership turns ambiguity into rigorous, executable engineering pipelines."
       ]
     },
-    {
-      "title": "Strict TDD & Air-gapped Governance",
-      "content": "Implemented rigorous engineering standards across the AI pipeline. Engineered 'El Lector' to audit domain know-how locally, paired with exhaustive fault-injection and mutation testing across 347 enterprise cases.",
-      "list": [
-        "1,138 automated green tests",
-        "Zero-telemetry data privacy",
-        "Synthetic-to-real evaluation frameworks"
-      ]
-    }
-  ],
-  "metrics_comparison": [
-    { "metric": "Runtime LLM Cost", "before": "Per Transaction", "after": "$0 (Local Compute)", "change": "100% Reduction" },
-    { "metric": "Test Infrastructure", "before": "Manual", "after": "1,138 Automated Tests", "change": "Enterprise-grade stability" },
-    { "metric": "Evaluation Sample", "before": "Small Scale", "after": "347 Verified Cases", "change": "Massive Scale Validation" }
-  ],
-  "takeaways": [
-    "Generative AI is best utilized to build ontologies, not to run daily deterministic transactions.",
-    "Shifting runtime decisions to local graph engines drastically outperforms LLMs in cost and reliability.",
-    "Strict TDD and air-gapped developer tools are mandatory for Fortune 100 data privacy.",
-    "True architectural leadership turns ambiguity into rigorous, executable engineering pipelines."
-  ]
-},
     {
       "id": "automated-ai-risk-auditing",
       "slug": "automated-ai-risk-auditing",
@@ -106,9 +135,24 @@
       "executive_summary": "Architected an automated, real-time risk auditing gateway that mathematically intercepts and validates high-dimensional production embeddings before text generation occurs, enabling deterministic compliance in regulated industries.",
       "paradigm_shift": "From reactive, post-incident validation to a proactive, pre-execution auditing gateway that enforces compliance at the mathematical level.",
       "kpis": [
-        { "label": "Compute Cost", "before": "Full Retraining", "after": "Localized Remapping", "impact": "💰 99% Reduction" },
-        { "label": "Risk Mitigation", "before": "Reactive", "after": "Proactive (ms)", "impact": "⚡ Instant" },
-        { "label": "Compliance", "before": "Probabilistic", "after": "Deterministic", "impact": "✅ Deterministic" }
+        {
+          "label": "Compute Cost",
+          "before": "Full Retraining",
+          "after": "Localized Remapping",
+          "impact": "💰 99% Reduction"
+        },
+        {
+          "label": "Risk Mitigation",
+          "before": "Reactive",
+          "after": "Proactive (ms)",
+          "impact": "⚡ Instant"
+        },
+        {
+          "label": "Compliance",
+          "before": "Probabilistic",
+          "after": "Deterministic",
+          "impact": "✅ Deterministic"
+        }
       ],
       "role_and_ownership": [
         "Architected the end-to-end automated risk auditing gateway.",
@@ -121,23 +165,50 @@
         {
           "title": "Pillar 1: High-Dimensional Interception & Geometric Analysis",
           "content": "Implemented a real-time mathematical filter to intercept and analyze high-dimensional embeddings before generation. This provides pre-execution auditing by detecting structural drift and semantic bias directly within the model's activation space.",
-          "list": ["Pre-Execution Auditing", "Hallucination Vector Isolation", "Real-Time Anomaly Detection"]
+          "list": [
+            "Pre-Execution Auditing",
+            "Hallucination Vector Isolation",
+            "Real-Time Anomaly Detection"
+          ]
         },
         {
           "title": "Pillar 2: Neuro-Symbolic Ontological Contrast",
           "content": "Routed the intercepted embeddings through a contrast pipeline connected to an enterprise Knowledge Graph. This layer systematically measures the discrepancy between the model's probabilistic output and deterministic, verified corporate/regulatory facts.",
-          "list": ["Audit-Ready Trace Logs", "Zero-Trust Input Guarding", "Factual Dissonance Calculation"]
+          "list": [
+            "Audit-Ready Trace Logs",
+            "Zero-Trust Input Guarding",
+            "Factual Dissonance Calculation"
+          ]
         },
         {
           "title": "Pillar 3: Localized Matrix Remapping & Real-Time Correction",
           "content": "Instead of costly full-network retraining, the gateway performs surgical, localized corrections on the embedding matrix. It realigns vectors to match the validated truth from the Knowledge Graph, instantly mitigating risk with minimal compute OPEX.",
-          "list": ["Instant Risk Defense", "99% Compute Cost Reduction", "Dynamic Truth Injection"]
+          "list": [
+            "Instant Risk Defense",
+            "99% Compute Cost Reduction",
+            "Dynamic Truth Injection"
+          ]
         }
       ],
       "metrics_comparison": [
-        { "metric": "Risk Mitigation", "before": "Reactive", "after": "Proactive (ms)", "change": "Real-Time Defense" },
-        { "metric": "Correction Cost", "before": "Full Retraining (Weeks)", "after": "Localized Remapping", "change": "99% OPEX Reduction" },
-        { "metric": "Auditability", "before": "Opaque Black-Box", "after": "Transparent (Pre-Execution)", "change": "Full Traceability" }
+        {
+          "metric": "Risk Mitigation",
+          "before": "Reactive",
+          "after": "Proactive (ms)",
+          "change": "Real-Time Defense"
+        },
+        {
+          "metric": "Correction Cost",
+          "before": "Full Retraining (Weeks)",
+          "after": "Localized Remapping",
+          "change": "99% OPEX Reduction"
+        },
+        {
+          "metric": "Auditability",
+          "before": "Opaque Black-Box",
+          "after": "Transparent (Pre-Execution)",
+          "change": "Full Traceability"
+        }
       ],
       "takeaways": [
         "True AI safety in regulated environments is a mathematical boundary, not a passive instruction.",
@@ -154,9 +225,24 @@
       "executive_summary": "Architected an enterprise-grade knowledge platform for Complex Engineering (EPC) data that eliminated structural hallucinations, dropped latency by 96%, and reduced costs by >99%.",
       "paradigm_shift": "Transitioned from brittle, non-deterministic LLM models to a resilient, NLP-first semantic graph infrastructure.",
       "kpis": [
-        { "label": "Latency", "before": "~248ms", "after": "~9ms", "impact": "⚡ 96% faster" },
-        { "label": "Cost per Project", "before": "$6.8M", "after": "$0.02", "impact": "💰 >99% savings" },
-        { "label": "Schema Coverage", "before": "73.7%", "after": "100%", "impact": "📊 Complete" }
+        {
+          "label": "Latency",
+          "before": "~248ms",
+          "after": "~9ms",
+          "impact": "⚡ 96% faster"
+        },
+        {
+          "label": "Cost per Project",
+          "before": "$6.8M",
+          "after": "$0.02",
+          "impact": "💰 >99% savings"
+        },
+        {
+          "label": "Schema Coverage",
+          "before": "73.7%",
+          "after": "100%",
+          "impact": "📊 Complete"
+        }
       ],
       "role_and_ownership": [
         "Owned complete semantic graph architecture and zero-orphan topology validation.",
@@ -169,18 +255,41 @@
         {
           "title": "NLP-First Extraction Pipeline",
           "content": "Replaced zero-shot LLM extractions with a hardened processing pipeline using custom spaCy pipelines for engineering domain and NER for engineering taxonomies.",
-          "list": ["Deterministic extraction rules", "Typed immutable artifacts", "100% data auditability"]
+          "list": [
+            "Deterministic extraction rules",
+            "Typed immutable artifacts",
+            "100% data auditability"
+          ]
         },
         {
           "title": "MCP Infrastructure & Service Layer",
           "content": "Built 13 specialized semantic tools exposed via dedicated MCP Server. Decoupled graph logic from consumption layer for safe query interface.",
-          "list": ["Graph traversal algorithms", "Automated validation rules", "Dynamic entity discovery"]
+          "list": [
+            "Graph traversal algorithms",
+            "Automated validation rules",
+            "Dynamic entity discovery"
+          ]
         }
       ],
       "metrics_comparison": [
-        { "metric": "Latency", "before": "~248ms", "after": "~9ms", "change": "96% Faster" },
-        { "metric": "Op. Cost", "before": "$6.8M/run", "after": "$0.02/proj", "change": ">99% Savings" },
-        { "metric": "Schema", "before": "73.7%", "after": "100%", "change": "+26.3%" }
+        {
+          "metric": "Latency",
+          "before": "~248ms",
+          "after": "~9ms",
+          "change": "96% Faster"
+        },
+        {
+          "metric": "Op. Cost",
+          "before": "$6.8M/run",
+          "after": "$0.02/proj",
+          "change": ">99% Savings"
+        },
+        {
+          "metric": "Schema",
+          "before": "73.7%",
+          "after": "100%",
+          "change": "+26.3%"
+        }
       ],
       "takeaways": [
         "NLP-First Architecture eliminated hallucinations through deterministic parsing.",
@@ -197,9 +306,24 @@
       "executive_summary": "Developed an asset-agnostic framework that reduces time-to-production for enterprise ontologies from months to hours while ensuring 100% validation coverage.",
       "paradigm_shift": "Replaced multi-month manual data modeling workshops with automated, multi-agent synthesis.",
       "kpis": [
-        { "label": "Time-to-Production", "before": "Months", "after": "Hours", "impact": ">100x faster" },
-        { "label": "Schema Flexibility", "before": "Rigid", "after": "Infinite", "impact": "Dynamic Scale" },
-        { "label": "Error Rate", "before": "Variable", "after": "0%", "impact": "Zero Hallucination" }
+        {
+          "label": "Time-to-Production",
+          "before": "Months",
+          "after": "Hours",
+          "impact": ">100x faster"
+        },
+        {
+          "label": "Schema Flexibility",
+          "before": "Rigid",
+          "after": "Infinite",
+          "impact": "Dynamic Scale"
+        },
+        {
+          "label": "Error Rate",
+          "before": "Variable",
+          "after": "0%",
+          "impact": "Zero Hallucination"
+        }
       ],
       "role_and_ownership": [
         "Owned end-to-end architecture from hybrid extraction to multi-agent protocols.",
@@ -212,18 +336,41 @@
         {
           "title": "Hybrid Semantic Extraction",
           "content": "Combines rule-based tokenization engines with contextual flexibility of highly structured LLM scoring for entity extraction with strict typing.",
-          "list": ["Full cardinality awareness", "Real-time disambiguation", "Typed entity mapping"]
+          "list": [
+            "Full cardinality awareness",
+            "Real-time disambiguation",
+            "Typed entity mapping"
+          ]
         },
         {
           "title": "Agentic Graph Refinement",
           "content": "Internal ecosystem with 3 core agents: Traversal, Validation, and Scoring, communicating via Model Context Protocol.",
-          "list": ["Semantic continuity analysis", "Automated constraint enforcement", "Structural health monitoring"]
+          "list": [
+            "Semantic continuity analysis",
+            "Automated constraint enforcement",
+            "Structural health monitoring"
+          ]
         }
       ],
       "metrics_comparison": [
-        { "metric": "Dev Cycle", "before": "Months", "after": "Hours", "change": ">100x Acceleration" },
-        { "metric": "Validation", "before": "Manual/Partial", "after": "Automated/100%", "change": "0% Miss Rate" },
-        { "metric": "Deployment", "before": "Weeks", "after": "Hours", "change": "168x Faster" }
+        {
+          "metric": "Dev Cycle",
+          "before": "Months",
+          "after": "Hours",
+          "change": ">100x Acceleration"
+        },
+        {
+          "metric": "Validation",
+          "before": "Manual/Partial",
+          "after": "Automated/100%",
+          "change": "0% Miss Rate"
+        },
+        {
+          "metric": "Deployment",
+          "before": "Weeks",
+          "after": "Hours",
+          "change": "168x Faster"
+        }
       ],
       "takeaways": [
         "Reusable across any domain; asset-agnostic design.",
@@ -240,9 +387,24 @@
       "executive_summary": "Designed an enterprise operating model for a GenAI & Data Platform Center of Excellence (CoE) that structurally solves the tech adoption bottleneck by replacing rigid, traditional training with a scalable Academy model incorporating cognitive accessibility and neurodivergent-friendly learning paths.",
       "paradigm_shift": "From: Monolithic, one-size-fits-all training sessions with high dropout and knowledge locked in experts. To: Adaptive, multi-profile educational ecosystem that treats human learning styles as a core architectural variable — delivering both CoE standardization and human-centered enablement.",
       "kpis": [
-        { "label": "Onboarding Time", "before": "Variable", "after": "6 Weeks", "impact": " predictable ramp-up" },
-        { "label": "Expert Dependency", "before": "High", "after": "Low", "impact": " a more resilient team" },
-        { "label": "AI Adoption", "before": "Fragmented", "after": "Standardized", "impact": " consistent use" }
+        {
+          "label": "Onboarding Time",
+          "before": "Variable",
+          "after": "6 Weeks",
+          "impact": "⚡ Predictable Ramp"
+        },
+        {
+          "label": "Expert Dependency",
+          "before": "High",
+          "after": "Low",
+          "impact": "🛡️ Resilient Team"
+        },
+        {
+          "label": "AI Adoption",
+          "before": "Fragmented",
+          "after": "Standardized",
+          "impact": "📊 Consistent Use"
+        }
       ],
       "role_and_ownership": [
         "Architected the GenAI & Data Platform Center of Excellence (CoE) operating model.",
@@ -255,18 +417,43 @@
         {
           "title": "Center of Excellence Backbone",
           "content": "Built a centralized operational blueprint with four operating fronts: reusable technical design patterns, rigorous governance guardrails, direct architectural scaffolding for strategic use cases, and systemic reduction of technical debt.",
-          "list": ["Development consistency", "Predictable operations", "Faster time-to-value", "Maintainable platform"]
+          "list": [
+            "Development consistency",
+            "Predictable operations",
+            "Faster time-to-value",
+            "Maintainable platform"
+          ]
         },
         {
           "title": "Neurodivergent-Inclusive Academy",
           "content": "Designed a learning architecture with differentiated cognitive tracks (technical vs. business), accessibility by design (for ADHD, autism, dyslexia), progressive scaffolding for a predictable 6-week ramp-up, and autonomy-oriented learning networks to eliminate expert dependency.",
-          "list": ["Predictable 6-week onboarding", "Cognitive accessibility", "Systematized knowledge", "Reduced expert dependency"]
+          "list": [
+            "Predictable 6-week onboarding",
+            "Cognitive accessibility",
+            "Systematized knowledge",
+            "Reduced expert dependency"
+          ]
         }
       ],
       "metrics_comparison": [
-        { "metric": "Onboarding", "before": "Unpredictable", "after": "6 Weeks", "change": "Stabilized" },
-        { "metric": "Knowledge", "before": "In Experts", "after": "In Systems", "change": "Democratized" },
-        { "metric": "Adoption", "before": "Ad-hoc", "after": "Systematic", "change": "Scaled" }
+        {
+          "metric": "Onboarding",
+          "before": "Unpredictable",
+          "after": "6 Weeks",
+          "change": "Stabilized"
+        },
+        {
+          "metric": "Knowledge",
+          "before": "In Experts",
+          "after": "In Systems",
+          "change": "Democratized"
+        },
+        {
+          "metric": "Adoption",
+          "before": "Ad-hoc",
+          "after": "Systematic",
+          "change": "Scaled"
+        }
       ],
       "takeaways": [
         "Scaling AI is a human architecture challenge, not just a technical one.",
@@ -274,28 +461,100 @@
         "Systematizing knowledge transfer is key to breaking expert dependency.",
         "A predictable onboarding process is a critical enabler of delivery resilience."
       ]
+    },
+    {
+      "id": "retrospective-data-auditing",
+      "slug": "retrospective-data-auditing",
+      "title": "Statistical Governance & Production Data Auditing",
+      "subtitle": "Preventing Silent Data Leakage, Target Contamination, and Statistical Bias Before Models Reach Production",
+      "executive_summary": "Executed a forensic statistical governance audit across enterprise Contact Center operations (n=10,466), a 20-feature regression benchmark, and 30 years of INEGI macroeconomic series (1993–2023), replacing naive heuristics with clustered OLS, strict chronological splits, and paired refutation controls.",
+      "paradigm_shift": "Transitioned from recipe-driven modeling heuristics to a standardized 5-phase statistical governance framework that detects silent data corruption before production deployment.",
+      "kpis": [
+        {
+          "label": "Contact Center Sentiment R²",
+          "before": "4.83% (Imputed)",
+          "after": "29.80% (Entity-Level)",
+          "impact": "📈 6.2x Signal Recovery"
+        },
+        {
+          "label": "Regression Benchmark (5-fold CV)",
+          "before": "0.713 (Single Split)",
+          "after": "0.838 (HistGradientBoosting)",
+          "impact": "⚡ +12.5 pts Generalization"
+        },
+        {
+          "label": "Macroeconomic Series",
+          "before": "Random Split",
+          "after": "Chronological Split",
+          "impact": "🛡️ Isolated -46.59% Shift"
+        }
+      ],
+      "role_and_ownership": [
+        "Designed standardized 5-phase multivariate statistical governance methodology.",
+        "Built reproducible Python/uv audit pipelines using statsmodels, scipy, and scikit-learn."
+      ],
+      "challenge": "Early-stage analyses suffered from classic statistical traps: imputing missing target variables (62.5% missingness), applying Chi-square to continuous averages, random train/test splits on monthly macroeconomic series, and confirmation bias in platform comparisons.",
+      "solution_sections": [
+        {
+          "title": "Entity Aggregation & Clustered Standard Errors",
+          "content": "Aggregating noisy daily Contact Center surveys by agent (agent_id) and integrating English Proficiency (EPL SCORE) revealed Solution Center adherence (SC% Trial, r=+0.44), AHT, and EPL as statistically significant operational drivers.",
+          "list": [
+            "Eliminated target mean imputation",
+            "Clustered standard errors by agent",
+            "Integrated English Proficiency metrics"
+          ]
+        },
+        {
+          "title": "Chronological Validation & Secondary Stress-Tests",
+          "content": "Enforced strict chronological splits on 30 years of INEGI IGAE data (1993–2023) to separate normal cycles from exogenous shocks, and stress-tested the 5-phase governance framework across auxiliary behavioral telemetry and multiplatform review benchmarks.",
+          "list": [
+            "Strict chronological train/test split",
+            "Base-2019 structural clustering",
+            "Paired multiplatform refutation controls"
+          ]
+        }
+      ],
+      "metrics_comparison": [
+        {
+          "metric": "Call Center Explained Variance (R²)",
+          "before": "4.83% (Daily)",
+          "after": "29.80% (Agent + EPL)",
+          "change": "+24.97 pp"
+        },
+        {
+          "metric": "Wizeline Challenge CV R²",
+          "before": "0.713 (Single Split)",
+          "after": "0.838 (5-fold HGB)",
+          "change": "+0.125"
+        }
+      ],
+      "takeaways": [
+        "Never impute the target variable (Y); filter to observed ground truth and respect entity hierarchy.",
+        "Predefine refutation tests (e.g., paired multiplatform controls) to neutralize confirmation bias.",
+        "Always separate time-series splits chronologically to expose true exogenous shocks."
+      ]
     }
   ],
   "professional_experience": [
     {
-  "company": "Blend",
-  "role": "Lead AI Engineer",
-  "period": "June 2026 - Present",
-  "src": "https://imgs.search.brave.com/g4EBkKnMYRiOSw7uNgnv1us-bP1h3HowoZ9FsVnkAEc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c25vd2ZsYWtlLmNv/bS9hZG9iZS9keW5h/bWljbWVkaWEvZGVs/aXZlci9kbS1haWQt/LWJjZDBiMGYxLWVl/NDUtNGE2NC1iOGI1/LTFkMjYyMDE2N2E2/Mi9ibGVuZDM2MC1s/bGMlNDAzeC5wbmc_/cHJlZmVyd2VicD10/cnVlJnF1YWxpdHk9/ODU",
-  "description": "Launching the new Mexico Vertical to architect enterprise-grade AI solutions for Fortune 100 companies. As Lead AI Engineer, I bridge strategic business vision and engineering execution across three core pillars: designing neural-symbolic and ontology-driven engines, enforcing technical governance by translating high-level stakeholder vision into strict executable roadmaps, and mentoring the next wave of top-tier AI professionals in Mexico.",
-  "achievements": [
-    "Architected and executed R&D spikes deriving Graph Ontologies via Medallion Pipelines (Raw -> Gold), establishing deterministic schema contracts that handle 80%+ of core logic and reserve LLMs strictly for edge cases.",
-    "Re-architected multi-stage agentic workflows by shifting runtime decisions to local, deterministic ontology engines, effectively eliminating repetitive token costs per transaction.",
-    "Enforced strict Test-Driven AI (TDD) methodologies across AI pipelines, implementing 1,100+ automated green tests, fault-injection/mutation testing, and 30+ boundary checks before production.",
-    "Designed multi-agent orchestration workflows that separate architectural decision-making from code generation and semantic mapping across 300+ enterprise cases.",
-    "Engineered air-gapped, zero-telemetry local developer tools (El Lector) to audit asynchronous task decisions and track domain know-how without exposing sensitive client data."
-  ]
-},
+      "company": "Blend",
+      "role": "Lead AI Engineer",
+      "period": "June 2026 - Present",
+      "src": "https://imgs.search.brave.com/g4EBkKnMYRiOSw7uNgnv1us-bP1h3HowoZ9FsVnkAEc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/c25vd2ZsYWtlLmNv/bS9hZG9iZS9keW5h/bWljbWVkaWEvZGVs/aXZlci9kbS1haWQt/LWJjZDBiMGYxLWVl/NDUtNGE2NC1iOGI1/LTFkMjYyMDE2N2E2/Mi9ibGVuZDM2MC1s/bGMlNDAzeC5wbmc_/cHJlZmVyd2VicD10/cnVlJnF1YWxpdHk9/ODU",
+      "description": "Launching Blend Mexico to deliver enterprise AI solutions for Fortune 100 companies, combining ontology-driven architectures, technical governance, and AI talent development.",
+      "achievements": [
+        "Built knowledge-graph pipelines that handle 80%+ of business logic through deterministic rules, reserving LLMs only for complex edge cases.",
+        "Redesigned multi-agent workflows to run routine decisions locally instead of calling LLMs on every transaction, eliminating repetitive token costs.",
+        "Enforced strict Test-Driven AI (TDD) methodologies across AI pipelines, implementing 1,100+ automated green tests, fault-injection/mutation testing, and 30+ boundary checks before production.",
+        "Designed multi-agent orchestration workflows that separate architectural decision-making from code generation and semantic mapping across 300+ enterprise cases.",
+        "Built 'El Lector', an offline developer tool to audit AI task decisions and capture domain knowledge without exposing sensitive client data."
+      ]
+    },
     {
       "company": "EY",
       "role": "Senior Databricks AI & Data Engineer / Consultant",
       "period": "July 2025 - June 2026",
-      "src":"https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
+      "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
       "description": "Working across enterprise AI and knowledge-system initiatives focused on ontology engineering, knowledge graphs, agentic retrieval, and scalable solution design in Fortune 500 environments. My role spans technical architecture, delivery stabilization, reusable accelerators, and capability-building for long-term enterprise adoption.",
       "achievements": [
         "Designed and stabilized ontology and knowledge graph solutions, improving semantic consistency, scalability, reuse, and maintainability.",
@@ -312,7 +571,7 @@
       "role": "Co-founder & Principal AI Consultant",
       "period": "January 2023 - July 2025",
       "description": "Founded and led a multidisciplinary team to deliver AI transformation and monetization strategies across Latin America, assuming full ownership of vision, strategy, and execution for international clients.",
-      "src":"https://miro.medium.com/v2/resize:fit:720/format:webp/1*M9WLen-vqtTwsZvueLBv0Q.jpeg",
+      "src": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*M9WLen-vqtTwsZvueLBv0Q.jpeg",
       "achievements": [
         "Generated $500k MXN in revenue through software development, AI consultancy, and technical training within a 2-year cycle.",
         "Led the development of Xook AI (Media Digitization & Generative Video), delivering a verified $1M MXN ROI through automation.",
@@ -328,7 +587,7 @@
     {
       "company": "Fundación Rafael Dondé",
       "role": "Solutions Architect",
-      "src":"https://archertroy.com/wp-content/uploads/2020/07/clientes-fundacion-donde.png",
+      "src": "https://archertroy.com/wp-content/uploads/2020/07/clientes-fundacion-donde.png",
       "period": "March 2025 - April 2025",
       "description": "Short-term strategic consulting focused on infrastructure modernization and AI roadmap definition.",
       "achievements": [
@@ -353,7 +612,7 @@
       "role": "Strategic AI Advisor & Lead Mentor",
       "location": "Osaka, Japan",
       "period": "2022 - 2023",
-      "src":"https://youtu.be/I8s1B7-Ra9o?si=zBo0cldzSQ4f9p92",
+      "src": "https://youtu.be/I8s1B7-Ra9o?si=zBo0cldzSQ4f9p92",
       "description": "I led the technical architecture and development strategy for 18 high-impact AI projects, providing expert supervision and validation while integrating advanced biometrics and neuroscience into commercial solutions.",
       "achievements": [
         "Directed the end-to-end development roadmap and technical validation for 18 student projects, ensuring TLR-grade outcomes.",
@@ -389,23 +648,32 @@
     {
       "engagement": "Strategic Technical Advisory",
       "date": "February 2026",
-      "details": "High-level consultation for a US-based research firm, focusing on architectural design and deployment strategies for advanced monitoring systems, assuming a strategic leadership role."
+      "details": "Advised a US research firm on architecture and deployment strategies for advanced monitoring systems."
     },
     {
       "date": "August 2025 - March 2026",
       "engagement": "Open Source Core Contribution: Model Context Protocol",
-      "details": "I resolved a critical architectural flaw in the Model Context Protocol TypeScript SDK regarding `mcp-session-id` persistence. I authored a hotfix for `StreamableHTTPClientTransport`, demonstrating ownership in resolving a key architectural problem.",
+      "details": "Investigated and documented browser session persistence issues in the official MCP TypeScript SDK, helping identify interoperability problems between browser transports, session negotiation, and protocol reconnection behavior.",
       "links": [
-        { "text": "Issue #852", "url": "https://github.com/modelcontextprotocol/typescript-sdk/issues/852" },
-        { "text": "Pull Request #1591", "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591" }
+        {
+          "text": "Issue #852",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/issues/852"
+        },
+        {
+          "text": "Pull Request #1591",
+          "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591"
+        }
       ]
     },
     {
       "date": "March 2026",
       "engagement": "Ontology Management Automation",
-      "details": "I designed and built a personal MCP server environment to automate the generation of complex structured data nodes and ontologies, taking full ownership of the conceptualization and implementation.",
+      "details": "Built a custom MCP server to automatically turn unstructured information into ontologies and knowledge-graph nodes.",
       "links": [
-        { "text": "Iran War KG", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439863922809065472/" }
+        {
+          "text": "Iran War KG",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439863922809065472/"
+        }
       ]
     }
   ],
@@ -417,7 +685,7 @@
         "title": "LAU | Local Agentic Utility",
         "year": 2026,
         "category": "Fintech / Agentic Utilities",
-        "description": "I developed the LAU proposal: an agentic financial utility that runs on private infrastructure to optimize investments using advanced mathematics. The platform provides privacy by design, intelligent execution connected to brokers with user authorization, and deployment options in the cloud or on private physical servers. Business models include Lite Plan, Pro Plan (success‑fee based), and Elite Plan (physical server installation), with a reported historical return of 20% annual and discounted founder programs.",
+        "description": "Designed a privacy-first agentic investment platform that optimizes portfolios using advanced mathematical models while keeping user data under direct control.",
         "src": "https://christopherorea.github.io/lau-join-now/Lau.jpeg",
         "tech_stack": [
           "Agentic AI",
@@ -436,26 +704,71 @@
       },
       {
         "id": "kg-creator",
-        "title":"Knowledge Graph Explorer and Creator",
+        "title": "Knowledge Graph Explorer and Creator",
         "year": 2026,
         "category": "Enterprise AI Solutions",
-        "description": "I conceived and directed the development of a lightweight knowledge graph system to analyze video content and research materials related to the Iran-Israel Conflict. I leveraged Bloom embeddings and Neo4j to uncover non-obvious relationships and patterns across sources, demonstrating ownership of the intelligence analysis strategy.",
+        "description": "Built a Neo4j knowledge graph to structure videos, reports, and research on the Iran-Israel conflict, revealing relationships across disparate sources.",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology%20and%20Knowledge%20Graph%20Builder.jpg",
-        "tech_stack": ["Neo4j", "NLP", "Knowledge Graph", "Digital Twins"],
-        "links":[
-          {"type": "Article", "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439863922809065472/"}
+        "tech_stack": [
+          "Neo4j",
+          "NLP",
+          "Knowledge Graph",
+          "Digital Twins"
+        ],
+        "links": [
+          {
+            "type": "Article",
+            "url": "https://www.linkedin.com/feed/update/urn:li:activity:7439863922809065472/"
+          }
         ]
       },
       {
+        "id": "gamedeck-hub",
+        "title": "GameDeck Hub & Medallion Gaming Telemetry",
+        "year": 2026,
+        "category": "Phygital Apps & Data Engineering",
+        "description": "Turned my Xbox game library into a collectible NFC-powered physical catalog while building a complete gaming telemetry platform to analyze player behavior across 14 years of gameplay.",
+        "tech_stack": [
+          "JavaScript",
+          "PWA",
+          "NTAG215 NFC",
+          "Google Apps Script",
+          "Medallion Architecture",
+          "Python / uv",
+          "Statsmodels"
+        ],
+        "links": [
+          {
+            "type": "Live App",
+            "url": "https://christopherorea.github.io/gamedeck-app/"
+          },
+          {
+            "type": "GitHub",
+            "url": "https://github.com/christopherorea/gamedeck-app"
+          }
+        ],
+        "business_impact": "Analyzed 14 years of Xbox data to show players finish games they pay for nearly 3x more often (80.4% vs. 29.6%) and stick with familiar franchises."
+      },
+      {
         "id": "ontology-creator",
-        "title":"Ontology MCP Creator",
+        "title": "Ontology MCP Creator",
         "year": 2026,
         "category": "Enterprise AI Solutions",
-        "description": "I designed and led the construction of a scalable MCP ML server enabling rapid ontology creation and reuse. I developed NLP pipelines capable of extracting entities, rules, constraints, and relationships from unstructured text in any format. This platform supports continuous agent evolution, accelerates demo development, and strengthens knowledge and reasoning capabilities for LLMs. I delivered ontologies, knowledge graphs, and Digital Twin foundations for 3+ S&P 500 clients, achieving TLR-7 outcomes and demonstrating full ownership from strategy to delivery.",
+        "description": "Built an MCP server and NLP pipeline that turns unstructured documents into reusable ontologies and knowledge graphs—powering AI reasoning and Digital Twins for 3+ S&P 500 clients.",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
-        "tech_stack": ["Generative AI", "MCP", "NLP", "Ontology Design", "Agentic AI Architectures", "Digital Twins"],
-        "links":[
-          {"type": "Documentation", "url": "https://www.linkedin.com/in/chrisgalleta/overlay/Position/2671677127/treasury/?profileId=ACoAABo-H2gBeVg4gJkEKHgo8r2KePZ86lyHiBM"}
+        "tech_stack": [
+          "Generative AI",
+          "MCP",
+          "NLP",
+          "Ontology Design",
+          "Agentic AI Architectures",
+          "Digital Twins"
+        ],
+        "links": [
+          {
+            "type": "Documentation",
+            "url": "https://www.linkedin.com/in/chrisgalleta/overlay/Position/2671677127/treasury/?profileId=ACoAABo-H2gBeVg4gJkEKHgo8r2KePZ86lyHiBM"
+          }
         ]
       },
       {
@@ -463,12 +776,46 @@
         "title": "LATAM IA: MCP Client",
         "year": 2025,
         "category": "Open Source Engineering",
-        "description": "I led the development of a privacy-focused open-source MCP client enabling custom AI agents to run on any device. It features seamless integration with LLMs like Gemini and a distributed, customizable architecture. I was responsible for the conception and initial implementation of this strategic project.",
+        "description": "Created a privacy-focused, open-source MCP client that lets custom AI agents run on any device and connect easily to models like Gemini.",
         "src": "https://raw.githubusercontent.com/christopherorea/Latam-IA-MCP-client/refs/heads/main/icons/icon-128.png",
-        "tech_stack": ["TypeScript", "MCP", "Gemini API"],
+        "tech_stack": [
+          "TypeScript",
+          "MCP",
+          "Gemini API"
+        ],
         "links": [
-          { "type": "Live Demo", "url": "https://christopherorea.github.io/Latam-IA-MCP-client/" },
-          { "type": "Documentation", "url": "https://github.com/christopherorea/Latam-IA-MCP-client" }
+          {
+            "type": "Live Demo",
+            "url": "https://christopherorea.github.io/Latam-IA-MCP-client/"
+          },
+          {
+            "type": "Documentation",
+            "url": "https://github.com/christopherorea/Latam-IA-MCP-client"
+          }
+        ]
+      },
+      {
+        "id": "suanpan-linear-algebra",
+        "title": "Suanpan 2/5 Analog Linear Algebra Simulator",
+        "year": 2026,
+        "category": "Mathematical Computing & Education",
+        "description": "Built an interactive Chinese abacus (Suanpan) simulator that teaches how to solve linear equations step by step using ancient Chinese math methods.",
+        "tech_stack": [
+          "TypeScript",
+          "React",
+          "Vite",
+          "Linear Algebra",
+          "Analog Computing"
+        ],
+        "links": [
+          {
+            "type": "Live App",
+            "url": "https://christopherorea.github.io/Algebra-lineal-abaco/"
+          },
+          {
+            "type": "GitHub",
+            "url": "https://github.com/christopherorea/Algebra-lineal-abaco"
+          }
         ]
       },
       {
@@ -476,10 +823,17 @@
         "title": "MCP SDK: Core Contribution",
         "year": 2026,
         "category": "Open Source Engineering",
-        "description": "I resolved a critical architectural flaw in the Model Context Protocol (MCP) TypeScript SDK regarding session persistence. I authored the official hotfix for StreamableHTTPClientTransport, taking ownership of solving a key architectural problem.",
-        "tech_stack": ["TypeScript", "MCP", "Distributed Systems"],
+        "description": "Investigated and documented browser session persistence issues in the official MCP TypeScript SDK, helping identify interoperability problems between browser transports, session negotiation, and protocol reconnection behavior.",
+        "tech_stack": [
+          "TypeScript",
+          "MCP",
+          "Distributed Systems"
+        ],
         "links": [
-          { "type": "Pull Request", "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591" }
+          {
+            "type": "Pull Request",
+            "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591"
+          }
         ]
       },
       {
@@ -487,10 +841,17 @@
         "title": "YouTube Semantic Extractor",
         "year": 2023,
         "category": "Data Engineering & NLP",
-        "description": "I designed and developed a Chrome extension for automated YouTube transcript extraction and ingestion. I orchestrated GCloud NLP pipelines for large-scale market intelligence and semantic analysis, demonstrating end-to-end ownership of the data process.",
-        "tech_stack": ["Chrome Extension API", "GCloud NLP", "JavaScript"],
+        "description": "Built a Chrome extension that automatically extracts YouTube transcripts and sends them to Google Cloud NLP pipelines for market research.",
+        "tech_stack": [
+          "Chrome Extension API",
+          "GCloud NLP",
+          "JavaScript"
+        ],
         "links": [
-          { "type": "Store", "url": "https://chromewebstore.google.com/detail/youtube-x-gcloud-transcri/jfkenhajfohdlbkelclafogeppnaopif" }
+          {
+            "type": "Store",
+            "url": "https://chromewebstore.google.com/detail/youtube-x-gcloud-transcri/jfkenhajfohdlbkelclafogeppnaopif"
+          }
         ]
       },
       {
@@ -498,47 +859,86 @@
         "title": "Consultor-IA.tech",
         "year": 2023,
         "category": "Enterprise AI Solutions",
-        "src":"https://miro.medium.com/v2/resize:fit:720/format:webp/1*M9WLen-vqtTwsZvueLBv0Q.jpeg",
-        "description": "I led the creation and delivery of customized AI solutions, focused on operational optimization and security-first architectures, with clear ownership over strategy and business outcomes.",
-        "tech_stack": ["Vertex AI", "HuggingFace", "Neo4j", "Docker"],
-        "links": [{ "type": "Live Demo", "url": "https://consultor-ia.tech" }]
+        "src": "https://miro.medium.com/v2/resize:fit:720/format:webp/1*M9WLen-vqtTwsZvueLBv0Q.jpeg",
+        "description": "Led the delivery of custom, security-first AI solutions focused on streamlining client operations.",
+        "tech_stack": [
+          "Vertex AI",
+          "HuggingFace",
+          "Neo4j",
+          "Docker"
+        ],
+        "links": [
+          {
+            "type": "Live Demo",
+            "url": "https://consultor-ia.tech"
+          }
+        ]
       },
       {
         "id": "violentometro-ai",
         "title": "Violentómetro: Prevention AI",
         "year": 2024,
         "category": "Social Impact / AI Safety",
-        "description": "I directed the development of an AI-powered detection system that identifies early signs of violence through voice and chat triage, demonstrating leadership in social impact projects with ownership over methodology and ethical implementation.",
-        "tech_stack": ["Voice AI", "NLP Classification", "Automated Triage"],
-        "links": [{ "type": "Live Demo", "url": "https://consultor-ia.tech/iniciativas/" }]
+        "description": "Built an AI triage system that spots early warning signs of abuse in voice and chat conversations to connect people with timely support.",
+        "tech_stack": [
+          "Voice AI",
+          "NLP Classification",
+          "Automated Triage"
+        ],
+        "links": [
+          {
+            "type": "Live Demo",
+            "url": "https://consultor-ia.tech/iniciativas/"
+          }
+        ]
       },
       {
         "id": "adike-legaltech",
         "title": "A-Diké: LegalTech Platform",
         "year": 2023,
-        "src":"https://consultor-ia.tech/wp-content/uploads/2025/10/adike.jpg",
+        "src": "https://consultor-ia.tech/wp-content/uploads/2025/10/adike.jpg",
         "category": "LegalTech",
-        "description": "I conceived and led the development of a Law Facilitator SaaS using Knowledge Graph RAGs for Latin America. The system features direct integration with court resolutions, providing simplified legal access through semantic search and NLP, validated in Mexico and Venezuela.",
-        "tech_stack": ["Knowledge Graph", "RAG Architecture", "Semantic Search", "LLMs", "Vector Databases"],
-        "links": [{ "type": "Live Demo", "url": "https://consultor-ia.tech/iniciativas/" }]
+        "description": "Built a LegalTech platform for Latin America that connects Knowledge Graphs with real court rulings to make legal research accessible in plain language.",
+        "tech_stack": [
+          "Knowledge Graph",
+          "RAG Architecture",
+          "Semantic Search",
+          "LLMs",
+          "Vector Databases"
+        ],
+        "links": [
+          {
+            "type": "Live Demo",
+            "url": "https://consultor-ia.tech/iniciativas/"
+          }
+        ]
       },
       {
         "id": "nasa-hackathon",
         "title": "NASA Hackathon: Mission Critical RAG",
         "category": "High-Pressure R&D",
-        "description": "I led the deployment of a specialized Knowledge Graph in 24 hours for real-time safety auditing at the NASA Hackathon, demonstrating execution capability under pressure and technical ownership.",
+        "description": "Built and deployed a Neo4j Knowledge Graph in 24 hours to audit sensor data in real time against NASA safety standards.",
         "business_impact": "Enabled real-time auditing of sensors against NASA safety standards, with direct impact on critical decision-making.",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/galactic.jpg",
-        "tech_stack": ["Knowledge Graph", "Neo4j", "RAG Architecture"]
+        "tech_stack": [
+          "Knowledge Graph",
+          "Neo4j",
+          "RAG Architecture"
+        ]
       },
       {
         "id": "xook-ai",
         "title": "Xook AI",
         "category": "Enterprise Automation",
-        "description": "I directed the development of a media digitization platform featuring news categorization, generative video creation, an interactive web app, and a WhatsApp bot newsletter. I assumed full ownership of the product strategy and its technical implementation.",
+        "description": "Built a media automation platform combining news categorization, generative video, a web app, and a WhatsApp newsletter bot.",
         "business_impact": "Automated critical processes, delivering $1M MXN in ROI through operational resource optimization.",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/aitana.png",
-        "tech_stack": ["Generative Video", "WhatsApp API", "NLP", "Python"]
+        "tech_stack": [
+          "Generative Video",
+          "WhatsApp API",
+          "NLP",
+          "Python"
+        ]
       },
       {
         "id": "ai-social-media",
@@ -547,7 +947,11 @@
         "description": "I developed and was responsible for an award-winning content generation solution using custom embedding models. Featured by the Mexican Secretariat of Public Education (SEP) for its technological impact.",
         "business_impact": "Re-engineered the solution for speed and cost-effectiveness, securing further seed funding, with strategic ownership over product evolution.",
         "src": "https://www.youtube.com/embed/ZgW3N6i3PzE",
-        "tech_stack": ["Custom Embeddings", "Vector Similarity", "Data Analytics"]
+        "tech_stack": [
+          "Custom Embeddings",
+          "Vector Similarity",
+          "Data Analytics"
+        ]
       },
       {
         "id": "fruitful-life-ai",
@@ -555,7 +959,12 @@
         "category": "Health Tech",
         "description": "I conceived and led the development of a mental health awareness app leveraging facial emotion recognition to combat stigma through early intervention. Reached the semifinals at the inaugural Code Launch Mexico hackathon, securing validated feedback from 14 active users to refine the core logic.",
         "src": "https://consultor-ia.tech/wp-content/uploads/2025/10/Captura-de-pantalla-2025-10-06-045520.png",
-        "tech_stack": ["Computer Vision", "Emotion Detection", "PWA", "Facial Expression Recognition"]
+        "tech_stack": [
+          "Computer Vision",
+          "Emotion Detection",
+          "PWA",
+          "Facial Expression Recognition"
+        ]
       },
       {
         "id": "mirai-innovation-mentor",
@@ -564,11 +973,25 @@
         "category": "Research and Development",
         "description": "I served as a strategic AI advisor and mentor for Mirai Innovation (Mexico/Japan). I led the technical development and strategic planning for 18 complex projects assigned to students, providing full supervision and technical validation. Additionally, I spearheaded AI applications for the public sector and delivered 10+ workshops at EMFUTECH 2023 in Japan covering xAI, MLOps, and NLP.",
         "src": "https://www.youtube.com/embed/I8s1B7-Ra9o",
-        "tech_stack": ["Ethical AI", "Reinforcement Learning", "MLOps", "Computer Vision"],
+        "tech_stack": [
+          "Ethical AI",
+          "Reinforcement Learning",
+          "MLOps",
+          "Computer Vision"
+        ],
         "links": [
-          { "type": "EMFUTECH Japan", "url": "https://www.mirai-innovation-lab.com/emfutech-japan-2023/" },
-          { "type": "10 Workshops", "url": "https://www.youtube.com/shorts/Gcjlz4APKxo" },
-          { "type": "Radio Interview", "url": "https://www.youtube.com/watch?v=U-yBA6DEisg" }
+          {
+            "type": "EMFUTECH Japan",
+            "url": "https://www.mirai-innovation-lab.com/emfutech-japan-2023/"
+          },
+          {
+            "type": "10 Workshops",
+            "url": "https://www.youtube.com/shorts/Gcjlz4APKxo"
+          },
+          {
+            "type": "Radio Interview",
+            "url": "https://www.youtube.com/watch?v=U-yBA6DEisg"
+          }
         ]
       },
       {
@@ -576,12 +999,22 @@
         "title": "GDG Speaker: AI Evangelism",
         "year": 2023,
         "category": "AI Advocacy",
-        "description": "A prolific speaker at Google Developer Groups across Mexico. I shared expertise on reducing time-to-market, Vertex AI, and LLM-powered applications, demonstrating community leadership and ownership in strategic knowledge transfer.",
+        "description": "Spoke at Google Developer Groups across Mexico on building and shipping LLM applications faster with Vertex AI.",
         "src": "https://www.youtube.com/embed/AJ1rG6ZATP4",
-        "tech_stack": ["Vertex AI", "LLMs", "GCloud"],
+        "tech_stack": [
+          "Vertex AI",
+          "LLMs",
+          "GCloud"
+        ],
         "links": [
-          { "type": "GDG Event", "url": "https://gdg.community.dev/events/details/google-gdg-hermosillo-presents-gdg-hermosillo-react-firebase-and-ai-with-gcloud/" },
-          { "type": "Talks Playlist", "url": "https://www.youtube.com/watch?v=Tgg2SludF38&list=PLnv6QfOebpsJFhWvHjUeMX7oC521725Vx" }
+          {
+            "type": "GDG Event",
+            "url": "https://gdg.community.dev/events/details/google-gdg-hermosillo-presents-gdg-hermosillo-react-firebase-and-ai-with-gcloud/"
+          },
+          {
+            "type": "Talks Playlist",
+            "url": "https://www.youtube.com/watch?v=Tgg2SludF38&list=PLnv6QfOebpsJFhWvHjUeMX7oC521725Vx"
+          }
         ]
       },
       {
@@ -589,11 +1022,19 @@
         "title": "Brain-Based Dynamic Art Studio",
         "year": 2023,
         "category": "Neuroscience & Generative AI",
-        "description": "I seamlessly blended art and neuroscience by creating a VR environment where users generate dynamic art via emotional analysis, stored as NFTs on the blockchain. This project served as the research cornerstone for institutional knowledge transfer and was selected to represent Mirai Innovation at Expo Osaka 2025.",
+        "description": "Created a VR experience that turns brainwave-driven emotions into live generative art—selected to represent Mirai Innovation at Expo Osaka 2025.",
         "src": "https://miro.medium.com/v2/resize:fit:720/format:webp/0*TvCUCufWE-uQqJw9.png",
-        "tech_stack": ["BMI (Brain-Machine Interface)", "Generative AI", "Blockchain", "NFTs"],
+        "tech_stack": [
+          "BMI (Brain-Machine Interface)",
+          "Generative AI",
+          "Blockchain",
+          "NFTs"
+        ],
         "links": [
-          { "type": "Demo", "url": "https://www.youtube.com/shorts/xk-o9SL6oFQ" }
+          {
+            "type": "Demo",
+            "url": "https://www.youtube.com/shorts/xk-o9SL6oFQ"
+          }
         ]
       },
       {
@@ -602,10 +1043,18 @@
         "year": 2022,
         "category": "R&D Training",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/chris-1000h.jpg",
-        "description": "Selected among the top 18 participants in Mexico for an intensive 3-month immersion in Japan. I mastered Robotics, AR/VR, and AI, completing two major projects: an AI idea generator and a brain-based art studio, demonstrating high-performance ownership in R&D environments.",
-        "tech_stack": ["Robotics", "AR/VR", "Blockchain", "AI"],
+        "description": "Selected among Mexico's top 18 participants for a 3-month R&D immersion in Japan focused on Robotics, AR/VR, and AI.",
+        "tech_stack": [
+          "Robotics",
+          "AR/VR",
+          "Blockchain",
+          "AI"
+        ],
         "links": [
-          { "type": "Interview", "url": "https://issuu.com/diarioplazajuarez_/docs/06-03-23/13" }
+          {
+            "type": "Interview",
+            "url": "https://issuu.com/diarioplazajuarez_/docs/06-03-23/13"
+          }
         ]
       },
       {
@@ -613,12 +1062,23 @@
         "title": "Lia: Contextual Grammar AI",
         "year": "2020-2021",
         "category": "NLP Research",
-        "description": "I led the development of an AI-powered chatbot providing lemmatization, synonyms, and contextual exercises. I researched and implemented memory optimization for Spacy modules, marking my initial foray into Transformers and LLMs, with ownership of the research and solution development.",
+        "description": "Built an AI grammar chatbot with contextual exercises and optimized spaCy memory usage in my first hands-on project with Transformers.",
         "src": "https://www.youtube.com/embed/GRFLl9rpcCc",
-        "tech_stack": ["NLP", "Spacy", "Transformers", "BERT"],
+        "tech_stack": [
+          "NLP",
+          "Spacy",
+          "Transformers",
+          "BERT"
+        ],
         "links": [
-          { "type": "Demo", "url": "https://youtube.com/shorts/A1m5BzWK1NM" },
-          { "type": "Article", "url": "https://medium.com/@thcookieh/from-zero-to-hero-my-beginnings-in-generative-ai-610f495276be" }
+          {
+            "type": "Demo",
+            "url": "https://youtube.com/shorts/A1m5BzWK1NM"
+          },
+          {
+            "type": "Article",
+            "url": "https://medium.com/@thcookieh/from-zero-to-hero-my-beginnings-in-generative-ai-610f495276be"
+          }
         ]
       }
     ]
@@ -722,13 +1182,13 @@
         "graduation_date": "January 2026"
       },
       {
-          "institution": "Mirai Innovation and Research Institute",
-          "degree": "Emerging Future Technologies Osaka",
-          "status": "Completed",
-          "graduation_date": "2022",
-          "highlights": [
-            "Awarded with Best project for industry."
-          ]
+        "institution": "Mirai Innovation and Research Institute",
+        "degree": "Emerging Future Technologies Osaka",
+        "status": "Completed",
+        "graduation_date": "2022",
+        "highlights": [
+          "Awarded with Best project for industry."
+        ]
       },
       {
         "institution": "IEU Universidad",
@@ -736,7 +1196,7 @@
         "status": "Graduated",
         "graduation_date": "2020",
         "highlights": [
-          "Created and led development of Open Questionare that analyzed 11k records in 20s utilizing NLP, NLG and Markov Chains, allowing actionable items to perform in the next months.",
+          "Built an open-response survey analyzer that processed 11,000 answers in 20 seconds using NLP, turning raw feedback into clear action items.",
           "Led social impact research on gender violence, contributing to proposed legislation in Quintana Roo."
         ]
       }
@@ -747,7 +1207,7 @@
       "title": "Strategic AI Thought Leadership",
       "issuer": "Independent Publication",
       "year": "2023 - Present",
-      "details": "Authored +90 specialized technical blogs on AI, ethics, and development; Cross social-media reach over +50,000 annually and establishing a significant presence in the LATAM AI community."
+      "details": "Wrote 90+ technical articles on AI, ethics, and software engineering, reaching over 50,000 readers a year across Latin America."
     },
     {
       "title": "Academic Citation: Ethics and Information Technology",
@@ -765,7 +1225,7 @@
     },
     {
       "title": "Semifinalist",
-      "issuer": "Code Launch Mexio",
+      "issuer": "Code Launch Mexico",
       "year": 2023,
       "details": "Reached semifinals at the inaugural Code Launch Mexico with an AI-driven mental health awareness app, securing validated feedback from 14 active users.",
       "link": "https://medium.com/@thcookieh/fruitful-life-a-new-way-to-treat-depression-in-mexico-c7d61f0a24ed"
@@ -805,7 +1265,7 @@
       },
       {
         "activity": "System Exploration",
-        "details": "Exploring massive system simulators (e.g., Starfield) for high immersion and complex mechanics.",
+        "details": "Exploring deep simulation games like Starfield and analyzing 14 years of my own gaming habits through GameDeck Hub.",
         "icon": "Gamepad2"
       }
     ]
