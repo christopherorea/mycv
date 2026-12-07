@@ -681,6 +681,29 @@
     "description": "A selection of my best work, from enterprise AI solutions to open-source contributions and social impact projects.",
     "projects": [
       {
+        "id": "wrapper-learning-mcp",
+        "title": "Wrapper Learning | Persistent Memory & MCP Reader",
+        "year": 2026,
+        "category": "Agentic Infrastructure & Developer Tools",
+        "description": "Built an agnostic, containerized personal knowledge engine that separates code from user data—exposing a live web reader with Mermaid diagrams and text-to-speech alongside a Streamable HTTP MCP server for AI agents.",
+        "tech_stack": [
+          "Python",
+          "MCP (Model Context Protocol)",
+          "Docker Compose",
+          "Flask",
+          "Mermaid.js",
+          "Web Speech API",
+          "Zero-PII Architecture"
+        ],
+        "links": [
+          {
+            "type": "GitHub",
+            "url": "https://github.com/christopherorea/wrapper_learning"
+          }
+        ],
+        "business_impact": "Enables persistent, air-gapped memory, reusable agent skills, and live source inspection across AI coding assistants without vendor lock-in or data leakage."
+      },
+      {
         "id": "lau-local-agentic-utility",
         "title": "LAU | Local Agentic Utility",
         "year": 2026,

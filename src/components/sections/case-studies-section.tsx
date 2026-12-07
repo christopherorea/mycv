@@ -60,17 +60,17 @@ export function CaseStudiesSection() {
                       <CardTitle className="text-2xl font-bold text-white group-hover:text-primary transition-colors">
                         {study.title}
                       </CardTitle>
-                      <p className="text-muted-foreground mt-2 line-clamp-2 h-[40px]">
+                      <p className="text-muted-foreground mt-2 line-clamp-2 min-h-[48px]">
                         {study.executive_summary}
                       </p>
                     </CardHeader>
                     
                     <CardContent className="relative z-10 flex-grow">
-                      <div className="grid grid-cols-3 gap-4 border-y border-white/5 py-6 mb-6">
+                      <div className="grid grid-cols-3 gap-3 border-y border-white/5 py-5 mb-6 items-start">
                         {study.kpis.slice(0, 3).map((kpi, idx) => (
-                          <div key={idx} className="text-center">
-                            <div className="text-primary font-bold text-lg">{kpi.after}</div>
-                            <div className="text-[10px] text-muted-foreground uppercase tracking-widest">{kpi.label}</div>
+                          <div key={idx} className="text-center min-w-0 px-1">
+                            <div className="text-primary font-bold text-sm sm:text-base leading-tight break-words mb-1">{kpi.after}</div>
+                            <div className="text-[10px] text-muted-foreground uppercase tracking-wider leading-snug break-words">{kpi.label}</div>
                           </div>
                         ))}
                       </div>
