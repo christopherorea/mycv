@@ -7,8 +7,8 @@
   },
   "profile": {
     "name": "Christopher Orea",
-    "title": "AI/ML Executive & Strategic Consultant",
-    "tagline": "From Engineer to Strategist: leading AI teams and turning complex research into measurable business results for the S&P 500.",
+    "title": "AI Architect | Deterministic Systems & Knowledge Graphs",
+    "tagline": "I design ontology-driven AI systems, epistemic Digital Twins, and MCP infrastructure that turn enterprise chaos into deterministic, auditable intelligence.",
     "location": "Merida, Yucatan, Mexico",
     "availability": "Consulting & Enterprise Engagements",
     "contact": {
@@ -681,6 +681,28 @@
     "description": "A selection of my best work, from enterprise AI solutions to open-source contributions and social impact projects.",
     "projects": [
       {
+        "id": "ontology-creator",
+        "title": "Ontology MCP Creator & Epistemic Digital Twin",
+        "year": 2026,
+        "category": "Enterprise AI Solutions",
+        "description": "Built an MCP server and NLP pipeline that turns unstructured documents into reusable ontologies and epistemic Digital Twins—separating live graph topology (t₀), forensic history (t₋ₙ), geometric L₂ anti-hallucination filtering, and $0-token deterministic contracts.",
+        "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
+        "tech_stack": [
+          "Generative AI",
+          "MCP",
+          "Neo4j",
+          "PyTorch Latent Space",
+          "Ontology Design",
+          "Digital Twins"
+        ],
+        "links": [
+          {
+            "type": "Documentation",
+            "url": "https://www.linkedin.com/in/chrisgalleta/overlay/Position/2671677127/treasury/?profileId=ACoAABo-H2gBeVg4gJkEKHgo8r2KePZ86lyHiBM"
+          }
+        ]
+      },
+      {
         "id": "wrapper-learning-mcp",
         "title": "Wrapper Learning | Persistent Memory & MCP Reader",
         "year": 2026,
@@ -702,6 +724,69 @@
           }
         ],
         "business_impact": "Enables persistent, air-gapped memory, reusable agent skills, and live source inspection across AI coding assistants without vendor lock-in or data leakage."
+      },
+      {
+        "id": "mcp-core-contribution",
+        "title": "MCP SDK: Core Contribution",
+        "year": 2026,
+        "category": "Open Source Engineering",
+        "description": "Investigated and documented browser session persistence issues in the official MCP TypeScript SDK, helping identify interoperability problems between browser transports, session negotiation, and protocol reconnection behavior.",
+        "tech_stack": [
+          "TypeScript",
+          "MCP",
+          "Distributed Systems"
+        ],
+        "links": [
+          {
+            "type": "Pull Request",
+            "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591"
+          }
+        ]
+      },
+      {
+        "id": "multivariate-data-auditing",
+        "title": "Multivariate Data Auditing Framework",
+        "year": 2026,
+        "category": "Statistical Governance & Data Science",
+        "description": "Open-source 5-phase multivariate auditing methodology and reproducible benchmark suite that uncovers data leakage, accounting identities, confounder bias, and misapplied statistical tests across production datasets and 86 repositories.",
+        "tech_stack": [
+          "Python / uv",
+          "Scikit-Learn",
+          "Statsmodels",
+          "SciPy",
+          "PCA & Clustering",
+          "GroupKFold CV"
+        ],
+        "links": [
+          {
+            "type": "GitHub",
+            "url": "https://github.com/christopherorea/multivariate-data-auditing"
+          }
+        ],
+        "business_impact": "Recovered 6.2x explained variance in contact-center sentiment (R² 4.83% to 29.80%) and boosted 5-fold CV generalization by +12.5 pts."
+      },
+      {
+        "id": "mcp-client-latam",
+        "title": "LATAM IA: MCP Client",
+        "year": 2025,
+        "category": "Open Source Engineering",
+        "description": "Created a privacy-focused, open-source MCP client that lets custom AI agents run on any device and connect easily to models like Gemini.",
+        "src": "https://raw.githubusercontent.com/christopherorea/Latam-IA-MCP-client/refs/heads/main/icons/icon-128.png",
+        "tech_stack": [
+          "TypeScript",
+          "MCP",
+          "Gemini API"
+        ],
+        "links": [
+          {
+            "type": "Live Demo",
+            "url": "https://christopherorea.github.io/Latam-IA-MCP-client/"
+          },
+          {
+            "type": "Documentation",
+            "url": "https://github.com/christopherorea/Latam-IA-MCP-client"
+          }
+        ]
       },
       {
         "id": "lau-local-agentic-utility",
@@ -773,51 +858,6 @@
         "business_impact": "Analyzed 14 years of Xbox data to show players finish games they pay for nearly 3x more often (80.4% vs. 29.6%) and stick with familiar franchises."
       },
       {
-        "id": "ontology-creator",
-        "title": "Ontology MCP Creator",
-        "year": 2026,
-        "category": "Enterprise AI Solutions",
-        "description": "Built an MCP server and NLP pipeline that turns unstructured documents into reusable ontologies and knowledge graphs—powering AI reasoning and Digital Twins for 3+ S&P 500 clients.",
-        "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
-        "tech_stack": [
-          "Generative AI",
-          "MCP",
-          "NLP",
-          "Ontology Design",
-          "Agentic AI Architectures",
-          "Digital Twins"
-        ],
-        "links": [
-          {
-            "type": "Documentation",
-            "url": "https://www.linkedin.com/in/chrisgalleta/overlay/Position/2671677127/treasury/?profileId=ACoAABo-H2gBeVg4gJkEKHgo8r2KePZ86lyHiBM"
-          }
-        ]
-      },
-      {
-        "id": "mcp-client-latam",
-        "title": "LATAM IA: MCP Client",
-        "year": 2025,
-        "category": "Open Source Engineering",
-        "description": "Created a privacy-focused, open-source MCP client that lets custom AI agents run on any device and connect easily to models like Gemini.",
-        "src": "https://raw.githubusercontent.com/christopherorea/Latam-IA-MCP-client/refs/heads/main/icons/icon-128.png",
-        "tech_stack": [
-          "TypeScript",
-          "MCP",
-          "Gemini API"
-        ],
-        "links": [
-          {
-            "type": "Live Demo",
-            "url": "https://christopherorea.github.io/Latam-IA-MCP-client/"
-          },
-          {
-            "type": "Documentation",
-            "url": "https://github.com/christopherorea/Latam-IA-MCP-client"
-          }
-        ]
-      },
-      {
         "id": "suanpan-linear-algebra",
         "title": "Suanpan 2/5 Analog Linear Algebra Simulator",
         "year": 2026,
@@ -838,24 +878,6 @@
           {
             "type": "GitHub",
             "url": "https://github.com/christopherorea/Algebra-lineal-abaco"
-          }
-        ]
-      },
-      {
-        "id": "mcp-core-contribution",
-        "title": "MCP SDK: Core Contribution",
-        "year": 2026,
-        "category": "Open Source Engineering",
-        "description": "Investigated and documented browser session persistence issues in the official MCP TypeScript SDK, helping identify interoperability problems between browser transports, session negotiation, and protocol reconnection behavior.",
-        "tech_stack": [
-          "TypeScript",
-          "MCP",
-          "Distributed Systems"
-        ],
-        "links": [
-          {
-            "type": "Pull Request",
-            "url": "https://github.com/modelcontextprotocol/typescript-sdk/pull/1591"
           }
         ]
       },
@@ -1226,6 +1248,12 @@
     ]
   },
   "awards_and_recognitions": [
+    {
+      "title": "Author: Arquitectura de la Certeza (In Progress)",
+      "issuer": "Technical Monograph",
+      "year": "2026 - Present",
+      "details": "Five-part technical treatise on engineering knowledge-centric, governable AI systems—bridging formal ontologies, latent geometry, and production case studies."
+    },
     {
       "title": "Strategic AI Thought Leadership",
       "issuer": "Independent Publication",
