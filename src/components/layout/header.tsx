@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Code, PanelRight } from "lucide-react";
 
-import { PORTFOLIO_DATA } from "@/lib/data";
+import { PORTFOLIO_DATA, siteConfig } from "@/lib/data";
 import { getIcon, cn } from "@/lib/utils";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger, SheetHeader, SheetTitle, SheetDescription } from "@/components/ui/sheet";
@@ -35,13 +35,18 @@ export function Header() {
         <div className="mr-4 flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Code className="h-6 w-6 text-primary" />
-            <span className="font-bold">@THCOOKIEH</span>
+            <span className="font-bold">{siteConfig.brandName}</span>
           </Link>
           <nav className="hidden lg:flex items-center space-x-5 text-sm font-medium text-muted-foreground">
-            <Link href="/#case-studies" className="hover:text-primary transition-colors">Case Studies</Link>
-            <Link href="/#projects" className="hover:text-primary transition-colors">Projects</Link>
-            <Link href="/#experience" className="hover:text-primary transition-colors">Experience</Link>
-            <Link href="/#awards" className="hover:text-primary transition-colors">Recognition</Link>
+            {siteConfig.sections.map((section) => (
+              <Link
+                key={section.id}
+                href={`#${section.id}`}
+                className="hover:text-primary transition-colors"
+              >
+                {section.label}
+              </Link>
+            ))}
           </nav>
         </div>
 

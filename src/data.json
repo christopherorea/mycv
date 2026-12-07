@@ -24,6 +24,27 @@
       "Japanese (Limited Working)"
     ]
   },
+  "site": {
+    "brandName": "@THCOOKIEH"
+  },
+  "sections": [
+    {
+      "id": "case-studies",
+      "label": "Case Studies"
+    },
+    {
+      "id": "projects",
+      "label": "Projects"
+    },
+    {
+      "id": "experience", 
+      "label": "Experience"
+    },
+    {
+      "id": "awards",
+      "label": "Recognition"
+    }
+  ],
   "executive_summary": {
     "philosophy": "I build AI systems that organizations can trust, audit, and scale—combining Agentic AI, Knowledge Graphs, and MLOps to turn experimentation into reliable business capability.",
     "core_pillars": [
