@@ -37,6 +37,12 @@ export function Header() {
             <Code className="h-6 w-6 text-primary" />
             <span className="font-bold">@THCOOKIEH</span>
           </Link>
+          <nav className="hidden lg:flex items-center space-x-5 text-sm font-medium text-muted-foreground">
+            <Link href="/#case-studies" className="hover:text-primary transition-colors">Case Studies</Link>
+            <Link href="/#projects" className="hover:text-primary transition-colors">Projects</Link>
+            <Link href="/#experience" className="hover:text-primary transition-colors">Experience</Link>
+            <Link href="/#awards" className="hover:text-primary transition-colors">Recognition</Link>
+          </nav>
         </div>
 
         <div className="flex flex-1 items-center justify-end space-x-2">

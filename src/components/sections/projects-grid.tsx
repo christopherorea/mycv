@@ -10,7 +10,22 @@ import { ChevronDown, ChevronUp } from "lucide-react";
 export function ProjectsGrid() {
   const { description, projects } = PORTFOLIO_DATA.featured_projects;
   const [showAll, setShowAll] = useState(false);
+  const [activeFilter, setActiveFilter] = useState("All");
   const projectsSectionRef = useRef<HTMLElement>(null);
+
+  const FILTERS = ["All", "MCP & Agents", "Enterprise AI", "Data & Auditing", "Open Source", "Apps & Math"];
+
+  const matchesFilter = (p: Project, filter: string) => {
+    if (filter === "All") return true;
+    const cat = (p.category || "").toLowerCase();
+    const stack = p.technologies.map((t) => t.name.toLowerCase()).join(" ");
+    if (filter === "MCP & Agents") return cat.includes("agent") || stack.includes("mcp");
+    if (filter === "Enterprise AI") return cat.includes("enterprise") || cat.includes("consulting") || cat.includes("legal");
+    if (filter === "Data & Auditing") return cat.includes("data") || cat.includes("statistical") || cat.includes("telemetry") || cat.includes("fintech");
+    if (filter === "Open Source") return cat.includes("open source");
+    if (filter === "Apps & Math") return cat.includes("math") || cat.includes("phygital") || cat.includes("social") || cat.includes("health");
+    return true;
+  };
 
   const PROJECTS: Project[] = projects.map((p, index) => {
       const technologies = p.tech_stack ? p.tech_stack.map((tech: string) => ({
@@ -40,7 +55,8 @@ export function ProjectsGrid() {
       };
   });
 
-  const projectsToShow = showAll ? PROJECTS : PROJECTS.slice(0, 6);
+  const filteredProjects = PROJECTS.filter((p) => matchesFilter(p, activeFilter));
+  const projectsToShow = (showAll || activeFilter !== "All") ? filteredProjects : filteredProjects.slice(0, 6);
 
   const handleToggleShowAll = () => {
     if (showAll) {
@@ -59,13 +75,26 @@ export function ProjectsGrid() {
           <p className="mx-auto mt-4 max-w-[700px] text-muted-foreground md:text-xl/relaxed">
             {description}
           </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-2">
+            {FILTERS.map((f) => (
+              <Button
+                key={f}
+                size="sm"
+                variant={activeFilter === f ? "default" : "outline"}
+                onClick={() => setActiveFilter(f)}
+                className="rounded-full text-xs"
+              >
+                {f}
+              </Button>
+            ))}
+          </div>
         </div>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {projectsToShow.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
-        {PROJECTS.length > 6 && (
+        {activeFilter === "All" && filteredProjects.length > 6 && (
           <div className="mt-12 text-center">
             <Button variant="outline" onClick={handleToggleShowAll}>
               {showAll ? "Show Less" : "View More Projects"}
