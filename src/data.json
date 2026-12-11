@@ -2,7 +2,7 @@
   "portfolio_metadata": {
     "owner": "Christopher Orea",
     "version": "4.3.0",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-11",
     "language": "en"
   },
   "profile": {
@@ -703,18 +703,19 @@
     "projects": [
       {
         "id": "ontology-creator",
-        "title": "Ontology MCP Creator & Epistemic Digital Twin",
+        "title": "Ontology MCP Generator & Epistemic Digital Twin",
         "year": 2026,
         "category": "Enterprise AI Solutions",
-        "description": "Built an MCP server and NLP pipeline that turns unstructured documents into reusable ontologies and epistemic Digital Twins—separating live graph topology (t₀), forensic history (t₋ₙ), geometric L₂ anti-hallucination filtering, and $0-token deterministic contracts.",
+        "description": "Built a full-stack Epistemic Digital Twin platform that transforms unstructured or scanned PDFs and daily Markdown notes into interactive force-directed ontologies. Features token-gated dual HTTP Streamable MCP servers (Action + Latent), no-code webhooks with automatic graph alert propagation, multi-tenant Firestore/GCS registries, and an explainable AI chat with live Mermaid diagrams, tool-call traces, 50/50 split-screen source PDF/Markdown viewer, and per-turn token/cost telemetry.",
         "src": "https://raw.githubusercontent.com/christopherorea/mycv/refs/heads/master/public/playground_assets/Ontology.png",
         "tech_stack": [
-          "Generative AI",
-          "MCP",
+          "MCP (HTTP Streamable)",
           "Neo4j",
           "PyTorch Latent Space",
-          "Ontology Design",
-          "Digital Twins"
+          "FastAPI",
+          "React + TypeScript",
+          "Firestore & GCS",
+          "Mermaid"
         ],
         "links": [
           {
